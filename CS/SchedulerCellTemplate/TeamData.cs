@@ -474,7 +474,7 @@ namespace SchedulingDemo
                     continue;
                 if (newStart >= start && newStart <= start.AddDays(7))
                     continue;
-                CreateCarWashAppt(newStart);
+                res.Add(CreateCarWashAppt(newStart));
             }
             return res;
         }
@@ -570,7 +570,7 @@ namespace SchedulingDemo
             DateTime newStart = start.AddYears(-2);
             while (newStart < start) {
                 newStart = newStart.AddDays(Random.Next(365/3, 365/2));
-                CreateDentistAppt(newStart);
+                res.Add(CreateDentistAppt(newStart));
             }
             return res;
         }

@@ -20,6 +20,7 @@ This example uses [Time Regions](https://docs.devexpress.com/WPF/401378/controls
                   TimeRegionsSource="{Binding TimeRegions}">
     <dxsch:DataSource.TimeRegionMappings>
         <dxsch:TimeRegionMappings Id="Id" 
+                                  Type="Type"
                                   ResourceId="CalendarId"
                                   Start="Start"
                                   End="End"

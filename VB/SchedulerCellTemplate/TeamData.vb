@@ -612,7 +612,7 @@ Namespace SchedulingDemo
                 If newStart >= start AndAlso newStart <= start.AddDays(7) Then
                     Continue Do
                 End If
-                CreateCarWashAppt(newStart)
+                res.Add(CreateCarWashAppt(newStart))
             Loop
             Return res
         End Function
@@ -706,7 +706,7 @@ Namespace SchedulingDemo
             Dim newStart As Date = start.AddYears(-2)
             Do While newStart < start
                 newStart = newStart.AddDays(Random.Next(365 \ 3, 365 \ 2))
-                CreateDentistAppt(newStart)
+                res.Add(CreateDentistAppt(newStart))
             Loop
             Return res
         End Function
